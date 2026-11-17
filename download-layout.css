@@ -1,0 +1,28 @@
+.download-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(24px, 4vw, 64px);
+  max-width: 1380px;
+  margin-inline: auto;
+}
+.download-instructions h1,
+.download-demo h2 {
+  margin-top: 0;
+}
+.download-demo {
+  padding: clamp(16px, 2vw, 24px);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--surface);
+}
+.download-demo video {
+  display: block;
+  width: 100%;
+  max-height: 70vh;
+  border-radius: 10px;
+  background: #080a0f;
+}
+@media (max-width: 760px) {
+  .download-layout { grid-template-columns: minmax(0, 1fr); }
+}
